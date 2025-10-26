@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="home">
+                <h3>HOME</h3>
+                <div id="score-background"><
+                    <p id="home-score">0</p>
+                </div>
+                <ul>
+                    <li onclick="incrementHomeScore(1)">+1</li>
+                    <li onclick="incrementHomeScore(2)">+2</li>
+                    <li onclick="incrementHomeScore(3)">+3</li>
+                </ul>
+            </div>
+            <div class="guest">
+                <h3>GUEST</h3>
+                <div id="score-background">
+                    <p id="guest-score">0</p>
+                </div>
+                <ul>
+                    <li onclick="incrementAwayScore(1)">+1</li>
+                    <li onclick="incrementAwayScore(2)">+2</li>
+                    <li onclick="incrementAwayScore(3)">+3</li>
+                </ul>
+            </div>
+            
+        </div>
+        <button onclick="startNewGame()">Start New Game</button>
+        <script src="index.js"></script>
+    </body>
+</html>

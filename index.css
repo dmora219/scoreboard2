@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    background-color: #1F2937;
+}
+@font-face {
+    font-family: "scoreboard";
+    src: url(assets/CursedTimerUlil-Aznm.ttf);
+}
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+h3{
+    color: white;
+}
+.home,.guest{
+    text-align: center;
+}
+#score-background{
+    background-color: black;
+    width: 155px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#guest-score, #home-score{
+    font-family: "scoreboard";
+    color: #F94F6D;
+    font-size: 70px;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0;
+}
+li{
+    color: #9AABD8;
+    border: 1px solid #9AABD8;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "scoreboard";
+    cursor: pointer;
+}
+
+button{
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: black;
+    color: #F94F6D;
+    border: 1px solid #F94F6D;
+}
+li:hover {
+  background-color: #ff7f90; /* lighter pink */
+  transform: scale(1.05);    /* slightly bigger */
+  transition: all 0.2s ease; /* smooth animation */
+}
+li:active {
+  background-color: #e03e56; /* darker pink */
+  transform: scale(0.95);     /* slightly smaller */
+  transition: all 0.1s ease;  /* smooth animation */
+}
